@@ -131,7 +131,7 @@ meant to outright replace the class textbook.
 That was _really freaking expensive_, especially for the target audience,
 who typically really need things spelled out in full.
 So I think LAMV was successful exactly _because_ it put in writing
-all the detailed exposition[^gpt] that others were simply unable or unwilling to do.
+all the detailed exposition that others were simply unable or unwilling to do.
 In this case the enormous cost paid off.
 
 [napkin]: https://web.evanchen.cc/napkin.html
@@ -148,14 +148,3 @@ In this case the enormous cost paid off.
     over time as you figure out how to be more cost-efficient.
     Good programmers do this all the time too (refactoring code to be shorter
     or deleting unnecessary components).
-
-[^gpt]:
-    Actually it could have been even more verbose if I was careless.
-    If you read the preface of LAMV, I mention that a lot of the solutions
-    to the example questions were initially drafted by ChatGPT,
-    but then for which I would slim down the output like crazy:
-    usually by a factor of 2 or 3.
-    (Actually, now that I think about it, I wonder if humans
-    might tend to spend too few words out of laziness,
-    whereas GPT spends too many words because it doesn't take time
-    to write words the same way humans do.)
