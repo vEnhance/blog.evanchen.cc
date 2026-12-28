@@ -71,7 +71,7 @@ rather than just the top countries with well-established training.)
 
 The first approximation you might have now is that training is bad.
 But I think that's the wrong conclusion, since, well,
-I have an [entire previous post](http://wp.me/p3jiSp-f2) dedicated to explaining
+I have an [entire previous post](/lessons) dedicated to explaining
 what I perceive as the benefits of the math contest experience.
 So I think **the conclusion is not that training is intrinsically bad,
 but rather than training must be meaningful**.
@@ -111,7 +111,7 @@ We do not want to eliminate the role of training entirely,
 because the whole point of math contests is to have a learning experience that
 lasts longer than the two-day contest every year.
 But at the same time, we need to ensure the training is interesting,
-that it is deep and teaches [skills like the ones I described before](http://wp.me/p3jiSp-f2).
+that it is deep and teaches [skills like the ones I described before](/lessons).
 
 Paying \$60 to buy a 300-page PDF is not meaningful.
 But spending many hours to work through the problems in that PDF might be.
