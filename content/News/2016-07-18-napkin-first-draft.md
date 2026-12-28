@@ -7,7 +7,7 @@ original_url: 2016/07/18/first-drafts-of-napkin-up/
 status: published
 ---
 
-EDIT: Here's a [July 19 draft](https://blog.evanchen.cc/wp-content/uploads/2016/07/napkin-2016-07-19.pdf) that fixes some of the glaring issues that were pointed out.
+EDIT: Current version of Napkin is available at <https://web.evanchen.cc/napkin.html>.
 
 This morning I finally uploaded the first drafts of my Napkin project,
 which I've been working on since December 2014. See the Napkin tab above for a listing of all drafts.
